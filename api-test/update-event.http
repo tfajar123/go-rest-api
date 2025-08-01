@@ -1,0 +1,10 @@
+PUT http://localhost:8080/events/5
+content-type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3QxQGV4YW1wbGUuY29tIiwiZXhwIjoxNzUzMzMxODk1LCJ1c2VyX2lkIjoyfQ.PvmexmFZQ_AtI-ktTgpebw1GjLfJYET7TxUc0lMJ9e8
+
+{
+    "name" : "asdasd",
+    "description" : "asdads",
+    "location" : "asdasd",
+    "dateTime" : "2025-01-02T00:00:00Z"
+}

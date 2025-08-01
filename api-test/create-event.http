@@ -1,0 +1,10 @@
+POST http://localhost:8080/events
+content-type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3QxQGV4YW1wbGUuY29tIiwiZXhwIjoxNzUzMzM3NDk5LCJ1c2VyX2lkIjoxfQ.EOv8dvax3tx1Kf6xrYnprSe-zOdPYlN-YEndbJQLl7g
+
+{
+    "name" : "Test Event User 22",
+    "description" : "A Test Event 22",
+    "location" : "Test Location 22",
+    "dateTime" : "2025-01-01T00:00:00Z"
+}
